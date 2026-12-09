@@ -1,6 +1,20 @@
 {
-  "checkedAt": "2026-12-08",
+  "checkedAt": "2026-12-09",
   "flags": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "website": "https://github.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "website": "https://www.digitalocean.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
     {
       "id": "docker",
       "name": "Docker",
@@ -9,9 +23,9 @@
       "httpStatus": 200
     },
     {
-      "id": "grafana",
-      "name": "Grafana Labs",
-      "website": "https://grafana.com/",
+      "id": "circleci",
+      "name": "CircleCI",
+      "website": "https://circleci.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -23,13 +37,6 @@
       "httpStatus": 200
     },
     {
-      "id": "github",
-      "name": "GitHub",
-      "website": "https://github.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "crowdstrike",
       "name": "CrowdStrike",
       "website": "https://www.crowdstrike.com",
@@ -37,16 +44,16 @@
       "httpStatus": 200
     },
     {
-      "id": "cloudlinux",
-      "name": "CloudLinux",
-      "website": "https://www.cloudlinux.com/",
+      "id": "auth0",
+      "name": "Auth0",
+      "website": "https://auth0.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "fingerprint",
-      "name": "Fingerprint",
-      "website": "https://fingerprint.com",
+      "id": "letsencrypt",
+      "name": "Let's Encrypt",
+      "website": "https://letsencrypt.org",
       "status": "changed",
       "httpStatus": 200
     },
@@ -65,9 +72,9 @@
       "httpStatus": 200
     },
     {
-      "id": "emsisoft",
-      "name": "Emsisoft",
-      "website": "https://www.emsisoft.com/",
+      "id": "metamask",
+      "name": "MetaMask",
+      "website": "https://metamask.io",
       "status": "changed",
       "httpStatus": 200
     },
@@ -79,9 +86,37 @@
       "httpStatus": 200
     },
     {
+      "id": "emsisoft",
+      "name": "Emsisoft",
+      "website": "https://www.emsisoft.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "deel",
+      "name": "Deel",
+      "website": "http://www.deel.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "buffer",
       "name": "Buffer",
       "website": "https://buffer.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "website": "https://www.klaviyo.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "customerio",
+      "name": "Customer.io",
+      "website": "https://customer.io",
       "status": "changed",
       "httpStatus": 200
     },
@@ -100,9 +135,30 @@
       "httpStatus": 200
     },
     {
-      "id": "coursera",
-      "name": "Coursera",
-      "website": "https://www.coursera.org/",
+      "id": "atlassian",
+      "name": "Atlassian",
+      "website": "https://www.atlassian.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "hackreactor",
+      "name": "Hack Reactor Remote",
+      "website": "https://www.hackreactor.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "cratedb",
+      "name": "CrateDB",
+      "website": "https://cratedb.com",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini",
+      "website": "https://www.capgemini.com/us-en/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -114,6 +170,13 @@
       "httpStatus": 200
     },
     {
+      "id": "bairesdev",
+      "name": "Bairesdev",
+      "website": "https://bairesdev.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "godaddy",
       "name": "GoDaddy",
       "website": "https://www.godaddy.com/",
@@ -121,9 +184,9 @@
       "httpStatus": 200
     },
     {
-      "id": "crossover",
-      "name": "Crossover",
-      "website": "https://www.crossover.com",
+      "id": "gft",
+      "name": "GFT",
+      "website": "https://www.gft.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -142,9 +205,23 @@
       "httpStatus": 404
     },
     {
+      "id": "crazygames",
+      "name": "CrazyGames",
+      "website": "https://www.crazygames.com",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "bandcamp",
       "name": "Bandcamp",
       "website": "https://bandcamp.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "maxicus",
+      "name": "Maxicus",
+      "website": "https://maxicus.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -161,13 +238,6 @@
       "website": "https://www.healthfinch.com/",
       "status": "unreachable",
       "error": "fetch failed"
-    },
-    {
-      "id": "airtreks",
-      "name": "AirTreks",
-      "website": "https://www.airtreks.com/",
-      "status": "changed",
-      "httpStatus": 200
     },
     {
       "id": "hopper",
