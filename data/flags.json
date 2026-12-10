@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "flags": [
     {
       "id": "github",
@@ -16,23 +16,16 @@
       "httpStatus": 200
     },
     {
-      "id": "docker",
-      "name": "Docker",
-      "website": "https://www.docker.com",
+      "id": "grafana",
+      "name": "Grafana Labs",
+      "website": "https://grafana.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "circleci",
-      "name": "CircleCI",
-      "website": "https://circleci.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "elastic",
-      "name": "Elastic",
-      "website": "https://www.elastic.co/",
+      "id": "anomali",
+      "name": "Anomali",
+      "website": "https://www.anomali.com/company/careers",
       "status": "changed",
       "httpStatus": 200
     },
@@ -44,16 +37,16 @@
       "httpStatus": 200
     },
     {
-      "id": "auth0",
-      "name": "Auth0",
-      "website": "https://auth0.com/",
+      "id": "cloudlinux",
+      "name": "CloudLinux",
+      "website": "https://www.cloudlinux.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "letsencrypt",
-      "name": "Let's Encrypt",
-      "website": "https://letsencrypt.org",
+      "id": "fingerprint",
+      "name": "Fingerprint",
+      "website": "https://fingerprint.com",
       "status": "changed",
       "httpStatus": 200
     },
@@ -65,6 +58,13 @@
       "httpStatus": 200
     },
     {
+      "id": "letsencrypt",
+      "name": "Let's Encrypt",
+      "website": "https://letsencrypt.org",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "kraken",
       "name": "Kraken",
       "website": "https://kraken.com",
@@ -72,9 +72,9 @@
       "httpStatus": 200
     },
     {
-      "id": "metamask",
-      "name": "MetaMask",
-      "website": "https://metamask.io",
+      "id": "consensys",
+      "name": "ConsenSys",
+      "website": "https://consensys.net/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -93,13 +93,6 @@
       "httpStatus": 200
     },
     {
-      "id": "deel",
-      "name": "Deel",
-      "website": "http://www.deel.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "buffer",
       "name": "Buffer",
       "website": "https://buffer.com/",
@@ -107,16 +100,9 @@
       "httpStatus": 200
     },
     {
-      "id": "klaviyo",
-      "name": "Klaviyo",
-      "website": "https://www.klaviyo.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "customerio",
-      "name": "Customer.io",
-      "website": "https://customer.io",
+      "id": "intercom",
+      "name": "Intercom",
+      "website": "https://www.intercom.io/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -135,16 +121,16 @@
       "httpStatus": 200
     },
     {
-      "id": "atlassian",
-      "name": "Atlassian",
-      "website": "https://www.atlassian.com/",
+      "id": "coursera",
+      "name": "Coursera",
+      "website": "https://www.coursera.org/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "hackreactor",
-      "name": "Hack Reactor Remote",
-      "website": "https://www.hackreactor.com/",
+      "id": "imaginelearning",
+      "name": "Imagine Learning",
+      "website": "https://www.imaginelearning.com",
       "status": "changed",
       "httpStatus": 200
     },
@@ -156,23 +142,9 @@
       "httpStatus": 200
     },
     {
-      "id": "capgemini",
-      "name": "Capgemini",
-      "website": "https://www.capgemini.com/us-en/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "evilmartians",
-      "name": "Evil Martians",
-      "website": "https://evilmartians.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "bairesdev",
-      "name": "Bairesdev",
-      "website": "https://bairesdev.com/",
+      "id": "cognizant",
+      "name": "Cognizant",
+      "website": "https://www.cognizant.com/in/en",
       "status": "changed",
       "httpStatus": 200
     },
@@ -184,16 +156,30 @@
       "httpStatus": 200
     },
     {
-      "id": "gft",
-      "name": "GFT",
-      "website": "https://www.gft.com/",
+      "id": "evilmartians",
+      "name": "Evil Martians",
+      "website": "https://evilmartians.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "website": "https://www.microsoft.com/",
+      "id": "capgemini",
+      "name": "Capgemini",
+      "website": "https://www.capgemini.com/us-en/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "bairesdev",
+      "name": "Bairesdev",
+      "website": "https://bairesdev.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "gft",
+      "name": "GFT",
+      "website": "https://www.gft.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -205,9 +191,23 @@
       "httpStatus": 404
     },
     {
-      "id": "crazygames",
-      "name": "CrazyGames",
-      "website": "https://www.crazygames.com",
+      "id": "akamai",
+      "name": "Akamai",
+      "website": "https://www.akamai.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "extremenetworks",
+      "name": "Extreme Networks",
+      "website": "https://www.extremenetworks.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "discord",
+      "name": "Discord",
+      "website": "https://discord.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -215,13 +215,6 @@
       "id": "bandcamp",
       "name": "Bandcamp",
       "website": "https://bandcamp.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "maxicus",
-      "name": "Maxicus",
-      "website": "https://maxicus.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -238,6 +231,13 @@
       "website": "https://www.healthfinch.com/",
       "status": "unreachable",
       "error": "fetch failed"
+    },
+    {
+      "id": "airtreks",
+      "name": "AirTreks",
+      "website": "https://www.airtreks.com/",
+      "status": "changed",
+      "httpStatus": 200
     },
     {
       "id": "hopper",
