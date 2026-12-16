@@ -23,7 +23,7 @@
     "blurb": "Hosts the code and workflows of most of the world's software teams.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "cf21cbe719ac0666"
+    "contentHash": "2fcbe5ef7dd5327b"
   },
   {
     "id": "gitlab",
@@ -61,7 +61,7 @@
     "blurb": "Runs one of the most widely used CI/CD pipelines for dev teams.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "b6bc85507ba79a07"
+    "contentHash": "047c02e648061824"
   },
   {
     "id": "digitalocean",
@@ -73,7 +73,7 @@
     "region": "Worldwide",
     "blurb": "Cloud hosting built for developers and small infrastructure teams.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "ea7b2dd86ec5b2f7"
   },
   {
@@ -151,7 +151,7 @@
     "region": "Worldwide",
     "blurb": "Cloud-native endpoint and threat detection platform for enterprises.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "5a20974bafe2a8e4"
   },
   {
@@ -177,7 +177,7 @@
     "region": "USA, UK, Singapore",
     "blurb": "Threat intelligence platform that correlates feeds against an org's own telemetry.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "375a11f7593c164d"
   },
   {
@@ -191,7 +191,7 @@
     "blurb": "Independent anti-malware vendor known for ransomware decryption tools.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "9843535845b1b3a6"
+    "contentHash": "61b1d2f9a42c6e8b"
   },
   {
     "id": "cloudlinux",
@@ -204,7 +204,7 @@
     "blurb": "Hardened Linux distribution built for shared hosting security.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "a2b28be7643e8a43"
+    "contentHash": "992068d7e6f59192"
   },
   {
     "id": "jupiterone",
@@ -281,8 +281,8 @@
     "region": "Worldwide",
     "blurb": "Device fingerprinting API for fraud detection and bot prevention.",
     "lastChecked": "2026-12-16",
-    "status": "ok",
-    "contentHash": "a4683cb4ee1b76ec"
+    "status": "changed",
+    "contentHash": "9944a0f452c7435b"
   },
   {
     "id": "ipinfo",
@@ -294,7 +294,7 @@
     "region": "Worldwide",
     "blurb": "IP geolocation and data API used widely in security tooling.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "97002129313446c1"
   },
   {
@@ -334,7 +334,7 @@
     "blurb": "One of the largest regulated cryptocurrency exchanges.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "a7eddb1e51df9198"
+    "contentHash": "8c60faff22c0811b"
   },
   {
     "id": "kraken",
@@ -347,7 +347,7 @@
     "blurb": "Long-running crypto exchange operating as an all-remote company.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "16ae09582477bc22"
+    "contentHash": "3c5f6064990f1c0f"
   },
   {
     "id": "consensys",
@@ -398,8 +398,8 @@
     "region": "Worldwide",
     "blurb": "Engineering company behind the Cardano blockchain.",
     "lastChecked": "2026-12-16",
-    "status": "ok",
-    "contentHash": "170ad819d6aaee2e"
+    "status": "changed",
+    "contentHash": "3847e406869d5770"
   },
   {
     "id": "dappradar",
@@ -412,7 +412,7 @@
     "blurb": "Discovery and analytics platform for decentralized apps and NFTs.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "1f5f69a037671543"
+    "contentHash": "a2643dc86dba2285"
   },
   {
     "id": "deel",
@@ -515,7 +515,7 @@
     "region": "Worldwide",
     "blurb": "CRM and marketing platform used by small and mid-size businesses.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "eef0c51babaa0823"
   },
   {
@@ -529,7 +529,7 @@
     "blurb": "Customer messaging and support platform with an AI-first inbox.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "808dc5f2172dc0c8"
+    "contentHash": "45df2dc0306bc97b"
   },
   {
     "id": "buffer",
@@ -542,7 +542,7 @@
     "blurb": "Social media scheduling tool run as a fully distributed team.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "2f8e30de63a3ddde"
+    "contentHash": "248fe2f450c35fa3"
   },
   {
     "id": "mailerlite",
@@ -554,8 +554,8 @@
     "region": "Worldwide",
     "blurb": "Email marketing tool focused on simplicity for small businesses.",
     "lastChecked": "2026-12-16",
-    "status": "ok",
-    "contentHash": "43e68cbbaf5b9b2c"
+    "status": "changed",
+    "contentHash": "710fb3a5a4ca0061"
   },
   {
     "id": "customerio",
@@ -567,7 +567,7 @@
     "region": "Worldwide",
     "blurb": "Behavioral messaging platform for triggered customer campaigns.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "daeb5e0bb61567ba"
   },
   {
@@ -607,7 +607,7 @@
     "blurb": "Work management platform for tracking team projects and goals.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "9dcce5fa77264bef"
+    "contentHash": "b287d9f85a6e5f9d"
   },
   {
     "id": "atlassian",
@@ -619,7 +619,7 @@
     "region": "USA, Europe, Asia, Australia",
     "blurb": "Makes Jira, Confluence and Trello for software and ops teams.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "2a8955159af9f806"
   },
   {
@@ -646,7 +646,7 @@
     "blurb": "Builds Todoist and Twist as a long-time fully remote company.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "ea00fb3c81a6a740"
+    "contentHash": "29b5fba942a06c5d"
   },
   {
     "id": "helpscout",
@@ -671,8 +671,8 @@
     "region": "Worldwide",
     "blurb": "Company behind WordPress.com, Tumblr and WooCommerce, fully distributed.",
     "lastChecked": "2026-12-16",
-    "status": "ok",
-    "contentHash": "70e7a792c9be546f"
+    "status": "changed",
+    "contentHash": "ece16abf82c40456"
   },
   {
     "id": "37signals",
@@ -697,7 +697,7 @@
     "region": "USA, Canada",
     "blurb": "Online course platform partnering with universities and companies.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "ae4b8c399605422b"
   },
   {
@@ -788,7 +788,7 @@
     "region": "Worldwide",
     "blurb": "Builds open-source MLOps tooling including DVC.",
     "lastChecked": "2026-12-16",
-    "status": "unreachable",
+    "status": "ok",
     "contentHash": "b6acd3e65848fb1d"
   },
   {
@@ -840,7 +840,7 @@
     "region": "India",
     "blurb": "Carbon accounting and sustainability analytics for enterprises.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "6aea66948b154655"
   },
   {
@@ -918,7 +918,7 @@
     "blurb": "Domain registration and website hosting for small businesses.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "a72f0a382c8140cd"
+    "contentHash": "99f6c16c1aaff755"
   },
   {
     "id": "cfpb",
@@ -943,8 +943,8 @@
     "region": "Worldwide",
     "blurb": "Global IT consulting and systems integration firm.",
     "lastChecked": "2026-12-16",
-    "status": "ok",
-    "contentHash": "6a3be103760f672c"
+    "status": "changed",
+    "contentHash": "8f33d4dd6c30879e"
   },
   {
     "id": "cognizant",
@@ -1007,7 +1007,7 @@
     "region": "Worldwide",
     "blurb": "Product design and development agency operating fully remote.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "dd8717a337a9269c"
   },
   {
@@ -1020,7 +1020,7 @@
     "region": "Worldwide",
     "blurb": "Staffing and software outsourcing firm based in Latin America.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "61cbe30bf594b0cd"
   },
   {
@@ -1136,7 +1136,7 @@
     "region": "Worldwide",
     "blurb": "Builds Azure, Windows, GitHub and the Microsoft 365 platform.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "3586ebb40890092e"
   },
   {
@@ -1161,7 +1161,7 @@
     "region": "USA, India",
     "blurb": "CDN and edge security provider protecting large-scale web traffic.",
     "lastChecked": "2026-12-16",
-    "status": "changed",
+    "status": "ok",
     "contentHash": "fa738fe3358075ec"
   },
   {
@@ -1226,7 +1226,7 @@
     "blurb": "Artist-first platform for selling and streaming independent music.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "41a4b5203bb4cafd"
+    "contentHash": "86bdc09198e74131"
   },
   {
     "id": "bandlab",
@@ -1265,7 +1265,7 @@
     "blurb": "Travel booking app known for fare prediction technology.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "959b87e733087631"
+    "contentHash": "34debdcbea67d1ce"
   },
   {
     "id": "airtreks",
@@ -1278,7 +1278,7 @@
     "blurb": "Specializes in booking complex multi-stop round-the-world flights.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "f239eed5b72a2341"
+    "contentHash": "7f8bf61eba7c9fa2"
   },
   {
     "id": "komoot",
@@ -1291,7 +1291,7 @@
     "blurb": "Route planning app for hikers and cyclists.",
     "lastChecked": "2026-12-16",
     "status": "changed",
-    "contentHash": "32c3e040180296cd"
+    "contentHash": "2203a5ede7b3dcea"
   },
   {
     "id": "caremessage",
