@@ -1,10 +1,17 @@
 {
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "flags": [
     {
-      "id": "digitalocean",
-      "name": "DigitalOcean",
-      "website": "https://www.digitalocean.com/",
+      "id": "docker",
+      "name": "Docker",
+      "website": "https://www.docker.com",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "website": "https://about.gitlab.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -16,23 +23,23 @@
       "httpStatus": 200
     },
     {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "website": "https://www.digitalocean.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "circleci",
+      "name": "CircleCI",
+      "website": "https://circleci.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "crowdstrike",
       "name": "CrowdStrike",
       "website": "https://www.crowdstrike.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "grafana",
-      "name": "Grafana Labs",
-      "website": "https://grafana.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "1password",
-      "name": "1Password",
-      "website": "https://www.1password.com",
       "status": "changed",
       "httpStatus": 200
     },
@@ -44,13 +51,6 @@
       "httpStatus": 200
     },
     {
-      "id": "coinbase",
-      "name": "Coinbase",
-      "website": "https://www.coinbase.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "kraken",
       "name": "Kraken",
       "website": "https://kraken.com",
@@ -58,16 +58,16 @@
       "httpStatus": 200
     },
     {
-      "id": "iohk",
-      "name": "IOHK",
-      "website": "https://iohk.io/",
+      "id": "cloudlinux",
+      "name": "CloudLinux",
+      "website": "https://www.cloudlinux.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "capchase",
-      "name": "Capchase",
-      "website": "https://www.capchase.com/",
+      "id": "deel",
+      "name": "Deel",
+      "website": "http://www.deel.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -79,23 +79,23 @@
       "httpStatus": 200
     },
     {
-      "id": "mailerlite",
-      "name": "MailerLite",
-      "website": "https://www.mailerlite.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "buffer",
-      "name": "Buffer",
-      "website": "https://buffer.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "emsisoft",
       "name": "Emsisoft",
       "website": "https://www.emsisoft.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "website": "https://www.klaviyo.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "website": "https://www.hubspot.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -107,9 +107,9 @@
       "httpStatus": 200
     },
     {
-      "id": "automattic",
-      "name": "Automattic",
-      "website": "https://automattic.com/",
+      "id": "buffer",
+      "name": "Buffer",
+      "website": "https://buffer.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -121,9 +121,9 @@
       "httpStatus": 200
     },
     {
-      "id": "intercom",
-      "name": "Intercom",
-      "website": "https://www.intercom.io/",
+      "id": "automattic",
+      "name": "Automattic",
+      "website": "https://automattic.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -135,23 +135,16 @@
       "httpStatus": 200
     },
     {
+      "id": "hackreactor",
+      "name": "Hack Reactor Remote",
+      "website": "https://www.hackreactor.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "doist",
       "name": "Doist",
       "website": "https://doist.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "bigcartel",
-      "name": "Big Cartel",
-      "website": "https://www.bigcartel.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "capgemini",
-      "name": "Capgemini",
-      "website": "https://www.capgemini.com/us-en/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -163,6 +156,20 @@
       "httpStatus": 200
     },
     {
+      "id": "cognizant",
+      "name": "Cognizant",
+      "website": "https://www.cognizant.com/in/en",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "evilmartians",
+      "name": "Evil Martians",
+      "website": "https://evilmartians.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "bairesdev",
       "name": "Bairesdev",
       "website": "https://bairesdev.com/",
@@ -170,9 +177,9 @@
       "httpStatus": 200
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "website": "https://www.microsoft.com/",
+      "id": "akamai",
+      "name": "Akamai",
+      "website": "https://www.akamai.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -184,13 +191,6 @@
       "httpStatus": 404
     },
     {
-      "id": "akamai",
-      "name": "Akamai",
-      "website": "https://www.akamai.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "bandcamp",
       "name": "Bandcamp",
       "website": "https://bandcamp.com/",
@@ -198,23 +198,9 @@
       "httpStatus": 200
     },
     {
-      "id": "maxicus",
-      "name": "Maxicus",
-      "website": "https://maxicus.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "komoot",
       "name": "Komoot",
       "website": "https://www.komoot.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "airtreks",
-      "name": "AirTreks",
-      "website": "https://www.airtreks.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -229,6 +215,13 @@
       "id": "hopper",
       "name": "Hopper",
       "website": "https://www.hopper.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "airtreks",
+      "name": "AirTreks",
+      "website": "https://www.airtreks.com/",
       "status": "changed",
       "httpStatus": 200
     }
