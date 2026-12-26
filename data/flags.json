@@ -1,10 +1,17 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-26",
   "flags": [
     {
       "id": "github",
       "name": "GitHub",
       "website": "https://github.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "website": "https://www.digitalocean.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -23,9 +30,9 @@
       "httpStatus": 200
     },
     {
-      "id": "emsisoft",
-      "name": "Emsisoft",
-      "website": "https://www.emsisoft.com/",
+      "id": "deel",
+      "name": "Deel",
+      "website": "http://www.deel.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -37,9 +44,16 @@
       "httpStatus": 200
     },
     {
-      "id": "buffer",
-      "name": "Buffer",
-      "website": "https://buffer.com/",
+      "id": "emsisoft",
+      "name": "Emsisoft",
+      "website": "https://www.emsisoft.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "metamask",
+      "name": "MetaMask",
+      "website": "https://metamask.io",
       "status": "changed",
       "httpStatus": 200
     },
@@ -61,6 +75,20 @@
       "id": "intercom",
       "name": "Intercom",
       "website": "https://www.intercom.io/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "hackreactor",
+      "name": "Hack Reactor Remote",
+      "website": "https://www.hackreactor.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "labelbox",
+      "name": "Labelbox",
+      "website": "https://labelbox.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -93,25 +121,11 @@
       "httpStatus": 200
     },
     {
-      "id": "bairesdev",
-      "name": "Bairesdev",
-      "website": "https://bairesdev.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "ibm",
       "name": "IBM",
       "website": "https://www.ibm.com",
       "status": "broken",
       "httpStatus": 404
-    },
-    {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "website": "https://www.microsoft.com/",
-      "status": "changed",
-      "httpStatus": 200
     },
     {
       "id": "akamai",
@@ -131,13 +145,6 @@
       "id": "komoot",
       "name": "Komoot",
       "website": "https://www.komoot.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "airtreks",
-      "name": "AirTreks",
-      "website": "https://www.airtreks.com/",
       "status": "changed",
       "httpStatus": 200
     },
