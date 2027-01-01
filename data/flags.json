@@ -1,13 +1,6 @@
 {
-  "checkedAt": "2026-12-31",
+  "checkedAt": "2027-01-01",
   "flags": [
-    {
-      "id": "docker",
-      "name": "Docker",
-      "website": "https://www.docker.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
     {
       "id": "digitalocean",
       "name": "DigitalOcean",
@@ -23,20 +16,6 @@
       "httpStatus": 200
     },
     {
-      "id": "grafana",
-      "name": "Grafana Labs",
-      "website": "https://grafana.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "datadog",
-      "name": "Datadog",
-      "website": "https://www.datadoghq.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "cofense",
       "name": "Cofense",
       "website": "https://cofense.com",
@@ -44,23 +23,30 @@
       "httpStatus": 200
     },
     {
-      "id": "crowdstrike",
-      "name": "CrowdStrike",
-      "website": "https://www.crowdstrike.com",
+      "id": "cloudlinux",
+      "name": "CloudLinux",
+      "website": "https://www.cloudlinux.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "fingerprint",
-      "name": "Fingerprint",
-      "website": "https://fingerprint.com",
+      "id": "ipinfo",
+      "name": "IPInfo",
+      "website": "https://ipinfo.io/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "letsencrypt",
-      "name": "Let's Encrypt",
-      "website": "https://letsencrypt.org",
+      "id": "dashlane",
+      "name": "Dashlane",
+      "website": "https://dashlane.com",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "website": "https://www.coinbase.com",
       "status": "changed",
       "httpStatus": 200
     },
@@ -72,13 +58,6 @@
       "httpStatus": 200
     },
     {
-      "id": "dappradar",
-      "name": "DappRadar",
-      "website": "https://dappradar.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "emsisoft",
       "name": "Emsisoft",
       "website": "https://www.emsisoft.com/",
@@ -86,9 +65,44 @@
       "httpStatus": 200
     },
     {
-      "id": "asana",
-      "name": "Asana",
-      "website": "https://asana.com/",
+      "id": "dappradar",
+      "name": "DappRadar",
+      "website": "https://dappradar.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "deel",
+      "name": "Deel",
+      "website": "http://www.deel.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "iohk",
+      "name": "IOHK",
+      "website": "https://iohk.io/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "metamask",
+      "name": "MetaMask",
+      "website": "https://metamask.io",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "buffer",
+      "name": "Buffer",
+      "website": "https://buffer.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "website": "https://www.klaviyo.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -100,9 +114,16 @@
       "httpStatus": 200
     },
     {
-      "id": "coursera",
-      "name": "Coursera",
-      "website": "https://www.coursera.org/",
+      "id": "intercom",
+      "name": "Intercom",
+      "website": "https://www.intercom.io/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "atlassian",
+      "name": "Atlassian",
+      "website": "https://www.atlassian.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -121,6 +142,20 @@
       "httpStatus": 200
     },
     {
+      "id": "coursera",
+      "name": "Coursera",
+      "website": "https://www.coursera.org/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "cratedb",
+      "name": "CrateDB",
+      "website": "https://cratedb.com",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "greenstitch",
       "name": "GreenStitch.io",
       "website": "https://greenstitch.io",
@@ -135,9 +170,16 @@
       "httpStatus": 404
     },
     {
-      "id": "bairesdev",
-      "name": "Bairesdev",
-      "website": "https://bairesdev.com/",
+      "id": "capgemini",
+      "name": "Capgemini",
+      "website": "https://www.capgemini.com/us-en/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "evilmartians",
+      "name": "Evil Martians",
+      "website": "https://evilmartians.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -149,18 +191,18 @@
       "httpStatus": 200
     },
     {
-      "id": "microsoft",
-      "name": "Microsoft",
-      "website": "https://www.microsoft.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "ibm",
       "name": "IBM",
       "website": "https://www.ibm.com",
       "status": "broken",
       "httpStatus": 404
+    },
+    {
+      "id": "crazygames",
+      "name": "CrazyGames",
+      "website": "https://www.crazygames.com",
+      "status": "changed",
+      "httpStatus": 200
     },
     {
       "id": "bandcamp",
@@ -170,9 +212,9 @@
       "httpStatus": 200
     },
     {
-      "id": "maxicus",
-      "name": "Maxicus",
-      "website": "https://maxicus.com/",
+      "id": "inshorts",
+      "name": "Inshorts",
+      "website": "https://www.inshorts.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -191,9 +233,23 @@
       "error": "fetch failed"
     },
     {
+      "id": "airtreks",
+      "name": "AirTreks",
+      "website": "https://www.airtreks.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "hopper",
       "name": "Hopper",
       "website": "https://www.hopper.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "episource",
+      "name": "Episource",
+      "website": "https://episource.com",
       "status": "changed",
       "httpStatus": 200
     }
