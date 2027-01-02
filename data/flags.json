@@ -1,13 +1,6 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "flags": [
-    {
-      "id": "digitalocean",
-      "name": "DigitalOcean",
-      "website": "https://www.digitalocean.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
     {
       "id": "github",
       "name": "GitHub",
@@ -16,37 +9,16 @@
       "httpStatus": 200
     },
     {
-      "id": "cofense",
-      "name": "Cofense",
-      "website": "https://cofense.com",
+      "id": "circleci",
+      "name": "CircleCI",
+      "website": "https://circleci.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "cloudlinux",
-      "name": "CloudLinux",
-      "website": "https://www.cloudlinux.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "ipinfo",
-      "name": "IPInfo",
-      "website": "https://ipinfo.io/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "dashlane",
-      "name": "Dashlane",
-      "website": "https://dashlane.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "coinbase",
-      "name": "Coinbase",
-      "website": "https://www.coinbase.com",
+      "id": "fingerprint",
+      "name": "Fingerprint",
+      "website": "https://fingerprint.com",
       "status": "changed",
       "httpStatus": 200
     },
@@ -54,13 +26,6 @@
       "id": "kraken",
       "name": "Kraken",
       "website": "https://kraken.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "emsisoft",
-      "name": "Emsisoft",
-      "website": "https://www.emsisoft.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -79,30 +44,37 @@
       "httpStatus": 200
     },
     {
-      "id": "iohk",
-      "name": "IOHK",
-      "website": "https://iohk.io/",
+      "id": "emsisoft",
+      "name": "Emsisoft",
+      "website": "https://www.emsisoft.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "metamask",
-      "name": "MetaMask",
-      "website": "https://metamask.io",
+      "id": "mailerlite",
+      "name": "MailerLite",
+      "website": "https://www.mailerlite.com",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "buffer",
-      "name": "Buffer",
-      "website": "https://buffer.com/",
+      "id": "clickup",
+      "name": "ClickUp",
+      "website": "https://clickup.com/",
       "status": "changed",
       "httpStatus": 200
     },
     {
-      "id": "klaviyo",
-      "name": "Klaviyo",
-      "website": "https://www.klaviyo.com/",
+      "id": "asana",
+      "name": "Asana",
+      "website": "https://asana.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
+      "id": "basecamp",
+      "name": "Basecamp",
+      "website": "https://basecamp.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -114,13 +86,6 @@
       "httpStatus": 200
     },
     {
-      "id": "intercom",
-      "name": "Intercom",
-      "website": "https://www.intercom.io/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "atlassian",
       "name": "Atlassian",
       "website": "https://www.atlassian.com/",
@@ -128,37 +93,9 @@
       "httpStatus": 200
     },
     {
-      "id": "doist",
-      "name": "Doist",
-      "website": "https://doist.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "hackreactor",
-      "name": "Hack Reactor Remote",
-      "website": "https://www.hackreactor.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "coursera",
-      "name": "Coursera",
-      "website": "https://www.coursera.org/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "cratedb",
-      "name": "CrateDB",
-      "website": "https://cratedb.com",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "greenstitch",
-      "name": "GreenStitch.io",
-      "website": "https://greenstitch.io",
+      "id": "intercom",
+      "name": "Intercom",
+      "website": "https://www.intercom.io/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -168,13 +105,6 @@
       "website": "https://www.istemai.com/",
       "status": "broken",
       "httpStatus": 404
-    },
-    {
-      "id": "capgemini",
-      "name": "Capgemini",
-      "website": "https://www.capgemini.com/us-en/",
-      "status": "changed",
-      "httpStatus": 200
     },
     {
       "id": "evilmartians",
@@ -198,6 +128,13 @@
       "httpStatus": 404
     },
     {
+      "id": "akamai",
+      "name": "Akamai",
+      "website": "https://www.akamai.com/",
+      "status": "changed",
+      "httpStatus": 200
+    },
+    {
       "id": "crazygames",
       "name": "CrazyGames",
       "website": "https://www.crazygames.com",
@@ -212,9 +149,9 @@
       "httpStatus": 200
     },
     {
-      "id": "inshorts",
-      "name": "Inshorts",
-      "website": "https://www.inshorts.com/",
+      "id": "airtreks",
+      "name": "AirTreks",
+      "website": "https://www.airtreks.com/",
       "status": "changed",
       "httpStatus": 200
     },
@@ -233,23 +170,9 @@
       "error": "fetch failed"
     },
     {
-      "id": "airtreks",
-      "name": "AirTreks",
-      "website": "https://www.airtreks.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
       "id": "hopper",
       "name": "Hopper",
       "website": "https://www.hopper.com/",
-      "status": "changed",
-      "httpStatus": 200
-    },
-    {
-      "id": "episource",
-      "name": "Episource",
-      "website": "https://episource.com",
       "status": "changed",
       "httpStatus": 200
     }
